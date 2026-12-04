@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="8" viewBox="0 0 1200 8" role="img"><path d="M0 3H1200" stroke="#25364a"/><path d="M0 3H110" stroke="#c3f85c" stroke-width="4"/><circle cx="120" cy="3" r="3" fill="#5ce1e6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="div-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c3f85c"/>
+      <stop offset="18%" stop-color="#5ce1e6"/>
+      <stop offset="55%" stop-color="#25364a"/>
+      <stop offset="100%" stop-color="#080d17"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 6H1200" stroke="#1b293b" stroke-width="1"/>
+  <path d="M0 6H360" stroke="url(#div-grad)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="148" cy="6" r="3" fill="#c3f85c"/>
+  <circle cx="364" cy="6" r="3" fill="#5ce1e6"/>
+</svg>

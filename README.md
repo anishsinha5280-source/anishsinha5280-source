@@ -1,15 +1,20 @@
-<!-- Upload this README and the complete assets folder to the root of the public anishsinha5280-source profile repository. -->
+<!-- GitHub Profile README + Interactive Portfolio Repository (anishsinha5280-source) -->
 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.png" />
-    <img src="./assets/hero.gif" width="1200" alt="Anish Sinha — Computer Science at VIT, specializing in Cybersecurity. Animated terminal and radar." />
+    <img src="./assets/hero.gif" width="1200" alt="Anish Sinha — Computer Science &amp; Engineering | VIT | Cybersecurity. Security Minds. Builder Instinct." />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/anishsinha5280-source?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-c3f85c?style=for-the-badge&amp;logo=github&amp;logoColor=080d17" alt="Explore my repositories" /></a>
+  <a href="https://anishsinha5280-source.github.io/anishsinha5280-source/"><img src="https://img.shields.io/badge/INTERACTIVE_PORTFOLIO-080d17?style=for-the-badge&amp;logo=vercel&amp;logoColor=c3f85c&amp;labelColor=0d1727&amp;color=c3f85c" alt="Launch Interactive Portfolio Website" /></a>
+  <a href="https://github.com/anishsinha5280-source?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-c3f85c?style=for-the-badge&amp;logo=github&amp;logoColor=080d17" alt="Explore my repositories" /></a>
   <a href="https://www.linkedin.com/in/anish-sinha-cybersec/"><img src="https://img.shields.io/badge/LET%27S_CONNECT-5ce1e6?style=for-the-badge&amp;logo=linkedin&amp;logoColor=080d17" alt="Connect on LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <sub>Interactive web experience available at <a href="https://anishsinha5280-source.github.io/anishsinha5280-source/"><code>anishsinha5280-source.github.io/anishsinha5280-source</code></a> once GitHub Pages is enabled.</sub>
 </p>
 
 <p align="center">
@@ -20,37 +25,47 @@
   <a href="#05--commit-trail"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/nav-activity-static.png" /><img src="./assets/nav-activity.gif" width="112" height="44" alt="Activity — jump to section" /></picture></a>
 </p>
 
+<p align="center">
+  <img src="./assets/divider.svg" width="1200" alt="" />
+</p>
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/section-1-static.png" />
-  <img src="./assets/section-1.gif" width="1200" alt="Identity — animated circuit background" />
+  <img src="./assets/section-1.gif" width="1200" alt="01 / Identity — Anish Sinha" />
 </picture>
 
 ## 01 / The person behind the terminal
 
 I’m a second-year **Computer Science and Engineering student at VIT**, specializing in **Cybersecurity**. I enjoy working across software development, networks, databases, and security research. I learn best by building practical projects, testing ideas in controlled environments, and documenting what works.
 
+```text
+> status     : B.Tech CSE (Cybersecurity) · Second Year @ VIT
+> community  : Junior Core Member — Whitehats Club
+> ethos      : Build it, test it, understand it, improve it
+```
+
 - **Core interests:** cybersecurity, network security, software engineering, and database systems
 - **Currently exploring:** machine learning and reproducible evaluations of AI-assisted security tools
-- **Community:** Junior Core Member at the **Whitehats Club**
+- **Community:** Junior Core Member of the **Whitehats Club**
 - **Approach:** build it, test it, understand it, improve it
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/section-2-static.png" />
-  <img src="./assets/section-2.gif" width="1200" alt="Toolkit — animated circuit background" />
+  <img src="./assets/section-2.gif" width="1200" alt="02 / Toolkit — Languages, Systems, Security, Data" />
 </picture>
 
 ## 02 / The toolkit
 
-| Area | Tools I work with |
+| Domain | Stack &amp; Instruments |
 | :--- | :--- |
-| **Languages** | C · C++ · Python · Java · SQL · JavaScript · TypeScript |
-| **Web development** | React |
-| **Systems & security** | Linux · Wireshark |
-| **Data & workflow** | Microsoft SQL Server · Git |
+| **Languages** | `C` · `C++` · `Python` · `Java` · `SQL` · `JavaScript` · `TypeScript` |
+| **Web development** | `React` |
+| **Systems &amp; security** | `Linux` · `Wireshark` |
+| **Database &amp; workflow** | `Microsoft SQL Server` · `Git` |
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/section-3-static.png" />
-  <img src="./assets/section-3.gif" width="1200" alt="Selected Work — animated circuit background" />
+  <img src="./assets/section-3.gif" width="1200" alt="03 / Selected Work — Applied Builds" />
 </picture>
 
 ## 03 / Selected builds
@@ -92,19 +107,19 @@ I’m a second-year **Computer Science and Engineering student at VIT**, special
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/section-4-static.png" />
-  <img src="./assets/section-4.gif" width="1200" alt="Research Lab — animated circuit background" />
+  <img src="./assets/section-4.gif" width="1200" alt="04 / Research Lab — Controlled Experiments" />
 </picture>
 
 ## 04 / Inside the lab
 
 Learning through controlled experiments, practical builds, and research.
 
-<details>
+<details open>
 <summary><b>Adaptive University Research Network</b> — Context-Aware Access Control</summary>
   <br />
   A network-security project concept for connecting university labs, faculty, students, and servers using VLANs, routing, ACLs, and firewall rules, with access decisions informed by context.
   <br /><br />
-  **Topics:** VLANs · IP addressing · Routing · ACLs · Firewalls · Wireshark
+  <strong>Topics:</strong> <code>VLANs</code> · <code>IP addressing</code> · <code>Routing</code> · <code>ACLs</code> · <code>Firewalls</code> · <code>Wireshark</code>
   <br />
 </details>
 
@@ -113,7 +128,7 @@ Learning through controlled experiments, practical builds, and research.
   <br />
   Exploring reproducible ways to compare LLM-assisted agents on security tasks inside isolated, controlled web and network labs. The emphasis is on repeatable experiments, clear evaluation criteria, and responsible testing.
   <br /><br />
-  **Focus:** LLM evaluation · Web security labs · Network testing · Reproducibility
+  <strong>Focus:</strong> <code>LLM evaluation</code> · <code>Web security labs</code> · <code>Network testing</code> · <code>Reproducibility</code>
 </details>
 
 <details>
@@ -121,28 +136,27 @@ Learning through controlled experiments, practical builds, and research.
   <br />
   Studying how AI-assisted collection and correlation of public online information can affect privacy, and how existing legal frameworks address the risks of persistent monitoring and profiling.
   <br /><br />
-  **Focus:** OSINT · Privacy · Responsible data use · Legal and ethical analysis
+  <strong>Focus:</strong> <code>OSINT</code> · <code>Privacy</code> · <code>Responsible data use</code> · <code>Legal and ethical analysis</code>
 </details>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/section-5-static.png" />
-  <img src="./assets/section-5.gif" width="1200" alt="Contributions — animated circuit background" />
+  <img src="./assets/section-5.gif" width="1200" alt="05 / Contributions — Commit Trail" />
 </picture>
 
 ## 05 / Commit trail
 
 The repositories tell the story: ideas, iterations, and lessons along the way.
 
-**[Browse repositories →](https://github.com/anishsinha5280-source?tab=repositories)** &nbsp; · &nbsp; **[View contribution history →](https://github.com/anishsinha5280-source)**
+**[Browse repositories →](https://github.com/anishsinha5280-source?tab=repositories)** &nbsp; · &nbsp; **[View contribution history →](https://github.com/anishsinha5280-source)** &nbsp; · &nbsp; **[Launch interactive portfolio →](https://anishsinha5280-source.github.io/anishsinha5280-source/)**
 
-<details>
-<summary><strong>Open live GitHub statistics</strong></summary>
-<br />
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=anishsinha5280-source&amp;show_icons=true&amp;hide_border=true&amp;bg_color=080d17&amp;title_color=c3f85c&amp;icon_color=5ce1e6&amp;text_color=bdc9db" alt="GitHub statistics, provided by an external service" width="49%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishsinha5280-source&amp;layout=compact&amp;hide_border=true&amp;bg_color=080d17&amp;title_color=c3f85c&amp;text_color=bdc9db" alt="Most used repository languages, provided by an external service" width="49%" />
 </p>
-</details>
 
 <br />
-<a href="https://github.com/anishsinha5280-source"><img src="./assets/footer.svg" width="1200" alt="Learn continuously. Build deliberately. Test responsibly." /></a>
+
+<p align="center">
+  <a href="https://github.com/anishsinha5280-source"><img src="./assets/footer.svg" width="1200" alt="Learn continuously. Build deliberately. Test responsibly." /></a>
+</p>
