@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion, useScroll, useTransform, useSpring, AnimatePresence } from 'framer-motion';
-import { ArrowDown, ArrowUpRight, Github, Linkedin, Menu, X, MoveUpRight, Sparkles, Command, ExternalLink } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Github, Linkedin, Menu, X, MoveUpRight } from 'lucide-react';
 
 const projects = [
   { n:'01', title:'Cyber-ROI', type:'Security / Product', desc:'A vulnerability prioritization experience that turns scattered findings into a clearer remediation order.', tags:['TypeScript','Risk prioritization'], url:'https://github.com/anishsinha5280-source/Cyber-ROI-Vulnerability-Risk-Prioritization', visual:'risk' },
