@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 186" width="1200" height="186" role="img" aria-label="Curved 3D project showcase preview: Robo Rebellion, DeadCode, NightShift, Cyber-ROI, GridSync">
+  <defs>
+    <linearGradient id="stripBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090A0C"/>
+      <stop offset="100%" stop-color="#130E0B"/>
+    </linearGradient>
+    <radialGradient id="deckAura" cx="50%" cy="100%" r="48%">
+      <stop offset="0%" stop-color="#E2984A" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#D65C3E" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090A0C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F6B86C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="stripClip">
+      <rect x="0" y="0" width="1200" height="186" rx="8"/>
+    </clipPath>
+    <style>
+      .c1 { animation: wave 5.6s ease-in-out infinite; }
+      .c2 { animation: wave 5.6s ease-in-out -1.1s infinite; }
+      .c3 { animation: waveCenter 4.4s ease-in-out infinite; }
+      .c4 { animation: wave 5.6s ease-in-out -2.2s infinite; }
+      .c5 { animation: wave 5.6s ease-in-out -3.3s infinite; }
+      .rim-run { stroke-dasharray: 180 620; animation: rimTrace 4.2s linear infinite; }
+      .sheen-pass { animation: sheenSlide 6.2s ease-in-out infinite; }
+      @keyframes wave {
+        0%, 100% { transform: translateY(4px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes waveCenter {
+        0%, 100% { transform: translateY(-2px); }
+        50% { transform: translateY(-9px); }
+      }
+      @keyframes rimTrace {
+        from { stroke-dashoffset: 800; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes sheenSlide {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(1320px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stripClip)">
+    <rect width="1200" height="186" fill="url(#stripBg)"/>
+    <rect width="1200" height="186" fill="url(#deckAura)"/>
+
+    <!-- Card 1 (Far Left): Robo Rebellion -->
+    <g class="c1" opacity="0.58">
+      <rect x="52" y="42" width="188" height="106" rx="9" fill="#13161A" stroke="#6B9AB4" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="68" y="64" fill="#8C939E" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1">011 · CONCEPT</text>
+      <text x="68" y="102" fill="#EFEBE3" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600">Robo Rebellion</text>
+      <text x="68" y="122" fill="#92A9BA" font-family="Georgia, serif" font-style="italic" font-size="12">RPG Concept</text>
+    </g>
+
+    <!-- Card 2 (Left): DeadCode -->
+    <g class="c2" opacity="0.82">
+      <rect x="264" y="34" width="206" height="118" rx="10" fill="#15171B" stroke="#D98C4E" stroke-opacity="0.45" stroke-width="1.1"/>
+      <text x="282" y="57" fill="#D98C4E" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1">002 · SHIPPED</text>
+      <text x="282" y="99" fill="#EFEBE3" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600">DeadCode</text>
+      <text x="282" y="120" fill="#B3B8C0" font-family="Georgia, serif" font-style="italic" font-size="12.5">AST &amp; 3D Lattice</text>
+      <rect x="282" y="131" width="54" height="2" fill="#D98C4E" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Card 3 (CENTER SPOTLIGHT): NightShift -->
+    <g class="c3">
+      <rect x="492" y="20" width="216" height="136" rx="11" fill="#1A120E" stroke="#E2984A" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect class="rim-run" x="492" y="20" width="216" height="136" rx="11" fill="none" stroke="#FFD08A" stroke-width="2"/>
+      <text x="512" y="45" fill="#E2984A" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">001 · FEATURED</text>
+      <text x="512" y="90" fill="#EFEBE3" font-family="'Segoe UI', Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.6">NightShift</text>
+      <text x="512" y="114" fill="#E2984A" font-family="Georgia, serif" font-style="italic" font-size="14">Vice Bay · Three.js</text>
+      <rect x="512" y="129" width="76" height="2.5" fill="#E2984A"/>
+      <circle cx="688" cy="41" r="3" fill="#E2984A">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Card 4 (Right): Cyber-ROI -->
+    <g class="c4" opacity="0.82">
+      <rect x="730" y="34" width="206" height="118" rx="10" fill="#15171B" stroke="#E2A64F" stroke-opacity="0.45" stroke-width="1.1"/>
+      <text x="748" y="57" fill="#E2A64F" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1">003 · SHIPPED</text>
+      <text x="748" y="99" fill="#EFEBE3" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="600">Cyber-ROI</text>
+      <text x="748" y="120" fill="#B3B8C0" font-family="Georgia, serif" font-style="italic" font-size="12.5">Risk Prioritization</text>
+      <rect x="748" y="131" width="54" height="2" fill="#E2A64F" fill-opacity="0.6"/>
+    </g>
+
+    <!-- Card 5 (Far Right): GridSync -->
+    <g class="c5" opacity="0.58">
+      <rect x="960" y="42" width="188" height="106" rx="9" fill="#13161A" stroke="#6B9AB4" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="976" y="64" fill="#6B9AB4" font-family="ui-monospace, monospace" font-size="9.5" letter-spacing="1">004 · SHIPPED</text>
+      <text x="976" y="102" fill="#EFEBE3" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">GridSync</text>
+      <text x="976" y="122" fill="#B3B8C0" font-family="Georgia, serif" font-style="italic" font-size="12">EV Depot · T-SQL</text>
+    </g>
+
+    <!-- Diagonal cinema light sheen sweeping all 5 cards -->
+    <polygon class="sheen-pass" points="0,0 160,0 60,186 -100,186" fill="url(#cardSheen)"/>
+
+    <!-- Footer cue -->
+    <text x="600" y="172" text-anchor="middle" fill="#8C939E" font-family="ui-monospace, monospace" font-size="9.8" letter-spacing="2">INTERACTIVE 3D CURVED DECK — DRAG · FLIP · INSPECT ON DIGITAL ATELIER ↗</text>
+  </g>
+</svg>

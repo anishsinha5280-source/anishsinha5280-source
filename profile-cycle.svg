@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Build, Test, Understand, Improve cycle">
+  <defs>
+    <style>
+      .s1 { animation: stepGlow 6.4s ease-in-out 0s infinite; }
+      .s2 { animation: stepGlow 6.4s ease-in-out 1.6s infinite; }
+      .s3 { animation: stepGlow 6.4s ease-in-out 3.2s infinite; }
+      .s4 { animation: stepGlow 6.4s ease-in-out 4.8s infinite; }
+      @keyframes stepGlow {
+        0%, 26%, 100% { fill: #9CA3AE; }
+        8%, 18% { fill: #E2984A; }
+      }
+      .packet {
+        animation: runBar 6.4s linear infinite;
+      }
+      @keyframes runBar {
+        from { transform: translateX(0); }
+        to { transform: translateX(856px); }
+      }
+    </style>
+  </defs>
+  <rect width="1200" height="72" rx="6" fill="#0B0C0E" stroke="#EFEBE3" stroke-opacity="0.1"/>
+  <line x1="140" y1="48" x2="1060" y2="48" stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"/>
+  <rect class="packet" x="140" y="46.5" width="74" height="3" rx="1.5" fill="#E2984A"/>
+
+  <text class="s1" fill="#9CA3AE" x="210" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2.4" font-weight="600">01 · BUILD</text>
+  <text class="s2" fill="#9CA3AE" x="470" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2.4" font-weight="600">02 · TEST</text>
+  <text class="s3" fill="#9CA3AE" x="730" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2.4" font-weight="600">03 · UNDERSTAND</text>
+  <text class="s4" fill="#9CA3AE" x="990" y="34" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" letter-spacing="2.4" font-weight="600">04 · IMPROVE</text>
+
+  <circle cx="340" cy="30" r="2.2" fill="#E2984A" fill-opacity="0.5"/>
+  <circle cx="600" cy="30" r="2.2" fill="#6B9AB4" fill-opacity="0.5"/>
+  <circle cx="860" cy="30" r="2.2" fill="#E2984A" fill-opacity="0.5"/>
+</svg>

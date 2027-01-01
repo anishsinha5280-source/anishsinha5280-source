@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-hidden="true">
+  <defs>
+    <style>
+      .gLeft { animation: inLeft 3.6s ease-in-out infinite; }
+      .gRight { animation: inRight 3.6s ease-in-out infinite; }
+      .centerFlash { transform-origin: 600px 14px; animation: flash 3.6s ease-in-out infinite; }
+      @keyframes inLeft {
+        0% { transform: translateX(0); opacity: 0.25; }
+        50% { transform: translateX(460px); opacity: 1; }
+        100% { transform: translateX(0); opacity: 0.25; }
+      }
+      @keyframes inRight {
+        0% { transform: translateX(0); opacity: 0.25; }
+        50% { transform: translateX(-460px); opacity: 1; }
+        100% { transform: translateX(0); opacity: 0.25; }
+      }
+      @keyframes flash {
+        0%, 40%, 100% { transform: rotate(45deg) scale(1); stroke: #E2984A; }
+        50% { transform: rotate(135deg) scale(1.65); stroke: #FFD08A; }
+      }
+    </style>
+  </defs>
+  <line x1="0" y1="14" x2="1200" y2="14" stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"/>
+  <rect class="gLeft" x="20" y="13" width="120" height="2" fill="#E2984A"/>
+  <rect class="gRight" x="1060" y="13" width="120" height="2" fill="#6B9AB4"/>
+  <rect class="centerFlash" x="596" y="10" width="8" height="8" fill="#0B0C0E" stroke="#E2984A" stroke-width="1.3"/>
+</svg>
