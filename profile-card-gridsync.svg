@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="608 236 592 218" width="592" height="218" role="img" aria-label="GridSync — EV Charging Engine (Shipped)">
+  <defs>
+    <!-- Unified global 1200x690 darkroom lighting rig (userSpaceOnUse keeps every pane aligned) -->
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="690">
+      <stop offset="0%" stop-color="#07080A"/>
+      <stop offset="50%" stop-color="#0B0C0E"/>
+      <stop offset="100%" stop-color="#17100B"/>
+    </linearGradient>
+    <radialGradient id="amberPool" gradientUnits="userSpaceOnUse" cx="290" cy="185" r="460">
+      <stop offset="0%" stop-color="#E2984A" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#E2984A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="slatePool" gradientUnits="userSpaceOnUse" cx="930" cy="510" r="470">
+      <stop offset="0%" stop-color="#6B9AB4" stop-opacity="0.21"/>
+      <stop offset="58%" stop-color="#6B9AB4" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emberPool" gradientUnits="userSpaceOnUse" cx="610" cy="675" r="390">
+      <stop offset="0%" stop-color="#D65C3E" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0B0C0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamWarm" gradientUnits="userSpaceOnUse" x1="340" y1="0" x2="720" y2="690">
+      <stop offset="0%" stop-color="#E2984A" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#E2984A" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#FFD08A" stop-opacity="0.23"/>
+      <stop offset="65%" stop-color="#E2984A" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#E2984A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamCool" gradientUnits="userSpaceOnUse" x1="900" y1="0" x2="540" y2="690">
+      <stop offset="0%" stop-color="#6B9AB4" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#6B9AB4" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#6B9AB4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6B9AB4" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#A7CEE3" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#EFEBE3" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#6B9AB4" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="paneClip">
+      <rect x="608" y="236" width="592" height="218" rx="8"/>
+    </clipPath>
+    <style>
+      .beam-warm { animation: sweepWarm 15s ease-in-out infinite; }
+      .beam-cool { animation: sweepCool 21s ease-in-out infinite; }
+      .grid-breathe { animation: gridFade 9s ease-in-out infinite; }
+      .compass-cw { transform-origin: 0px 0px; animation: rotCW 62s linear infinite; }
+      .compass-ccw { transform-origin: 0px 0px; animation: rotCCW 84s linear infinite; }
+      .moteA { animation: driftA 9.2s ease-in-out infinite; }
+      .moteB { animation: driftB 11.8s ease-in-out infinite; }
+      .moteC { animation: driftC 13.4s ease-in-out infinite; }
+      .dot-pulse { animation: dotGlow 3.2s ease-in-out infinite; }
+      @keyframes sweepWarm {
+        0%, 100% { transform: translateX(-280px); opacity: 0.72; }
+        50% { transform: translateX(300px); opacity: 1; }
+      }
+      @keyframes sweepCool {
+        0%, 100% { transform: translateX(240px); opacity: 0.55; }
+        50% { transform: translateX(-260px); opacity: 0.92; }
+      }
+      @keyframes gridFade {
+        0%, 100% { opacity: 0.058; }
+        50% { opacity: 0.105; }
+      }
+      @keyframes rotCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes rotCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes driftA {
+        0%, 100% { transform: translateY(0px); opacity: 0.28; }
+        50% { transform: translateY(-16px); opacity: 0.72; }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translateY(4px); opacity: 0.22; }
+        50% { transform: translateY(-14px); opacity: 0.62; }
+      }
+      @keyframes driftC {
+        0%, 100% { transform: translateY(-2px); opacity: 0.34; }
+        50% { transform: translateY(-18px); opacity: 0.76; }
+      }
+      @keyframes dotGlow {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .beam-warm, .beam-cool, .grid-breathe, .compass-cw, .compass-ccw,
+        .moteA, .moteB, .moteC, .dot-pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#paneClip)">
+    <!-- Base obsidian sheet + warm/cool ambient pools -->
+    <rect x="0" y="0" width="1200" height="690" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="690" fill="url(#amberPool)"/>
+    <rect x="0" y="0" width="1200" height="690" fill="url(#slatePool)"/>
+    <rect x="0" y="0" width="1200" height="690" fill="url(#emberPool)"/>
+
+    <!-- Shared breathing optical registration grid -->
+    <g class="grid-breathe" stroke="#EFEBE3" stroke-width="1">
+      <line x1="150" y1="0" x2="150" y2="690"/>
+      <line x1="300" y1="0" x2="300" y2="690"/>
+      <line x1="450" y1="0" x2="450" y2="690"/>
+      <line x1="600" y1="0" x2="600" y2="690"/>
+      <line x1="750" y1="0" x2="750" y2="690"/>
+      <line x1="900" y1="0" x2="900" y2="690"/>
+      <line x1="1050" y1="0" x2="1050" y2="690"/>
+      <line x1="0" y1="115" x2="1200" y2="115"/>
+      <line x1="0" y1="230" x2="1200" y2="230"/>
+      <line x1="0" y1="345" x2="1200" y2="345"/>
+      <line x1="0" y1="460" x2="1200" y2="460"/>
+      <line x1="0" y1="575" x2="1200" y2="575"/>
+    </g>
+
+    <!-- Intersection calibration ticks -->
+    <g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="145" y1="115" x2="155" y2="115"/><line x1="150" y1="110" x2="150" y2="120"/></g>
+      <g stroke="#E2984A" stroke-opacity="0.24" stroke-width="1"><line x1="295" y1="115" x2="305" y2="115"/><line x1="300" y1="110" x2="300" y2="120"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="445" y1="115" x2="455" y2="115"/><line x1="450" y1="110" x2="450" y2="120"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="745" y1="115" x2="755" y2="115"/><line x1="750" y1="110" x2="750" y2="120"/></g>
+      <g stroke="#6B9AB4" stroke-opacity="0.24" stroke-width="1"><line x1="895" y1="115" x2="905" y2="115"/><line x1="900" y1="110" x2="900" y2="120"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="1045" y1="115" x2="1055" y2="115"/><line x1="1050" y1="110" x2="1050" y2="120"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="145" y1="345" x2="155" y2="345"/><line x1="150" y1="340" x2="150" y2="350"/></g>
+      <g stroke="#E2984A" stroke-opacity="0.22" stroke-width="1"><line x1="295" y1="345" x2="305" y2="345"/><line x1="300" y1="340" x2="300" y2="350"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.16" stroke-width="1"><line x1="445" y1="345" x2="455" y2="345"/><line x1="450" y1="340" x2="450" y2="350"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.16" stroke-width="1"><line x1="745" y1="345" x2="755" y2="345"/><line x1="750" y1="340" x2="750" y2="350"/></g>
+      <g stroke="#6B9AB4" stroke-opacity="0.24" stroke-width="1"><line x1="895" y1="345" x2="905" y2="345"/><line x1="900" y1="340" x2="900" y2="350"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="1045" y1="345" x2="1055" y2="345"/><line x1="1050" y1="340" x2="1050" y2="350"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="145" y1="575" x2="155" y2="575"/><line x1="150" y1="570" x2="150" y2="580"/></g>
+      <g stroke="#6B9AB4" stroke-opacity="0.22" stroke-width="1"><line x1="295" y1="575" x2="305" y2="575"/><line x1="300" y1="570" x2="300" y2="580"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="445" y1="575" x2="455" y2="575"/><line x1="450" y1="570" x2="450" y2="580"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="745" y1="575" x2="755" y2="575"/><line x1="750" y1="570" x2="750" y2="580"/></g>
+      <g stroke="#E2984A" stroke-opacity="0.24" stroke-width="1"><line x1="895" y1="575" x2="905" y2="575"/><line x1="900" y1="570" x2="900" y2="580"/></g>
+      <g stroke="#EFEBE3" stroke-opacity="0.14" stroke-width="1"><line x1="1045" y1="575" x2="1055" y2="575"/><line x1="1050" y1="570" x2="1050" y2="580"/></g>
+    </g>
+
+    <!-- Grand shared optical compass centered at grid midpoint (600, 345) -->
+    <g transform="translate(600, 345)" fill="none">
+      <circle class="compass-cw" r="228" stroke="#E2984A" stroke-opacity="0.24" stroke-width="1.1" stroke-dasharray="36 18 6 18 72 22"/>
+      <circle class="compass-ccw" r="392" stroke="#6B9AB4" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="14 22 48 20"/>
+      <circle r="548" stroke="#EFEBE3" stroke-opacity="0.09" stroke-width="1"/>
+    </g>
+
+    <!-- Crossing diagonal halogen & slate light shafts -->
+    <polygon class="beam-warm" points="300,-20 620,-20 960,710 640,710" fill="url(#beamWarm)"/>
+    <polygon class="beam-cool" points="860,-20 1120,-20 740,710 480,710" fill="url(#beamCool)"/>
+
+    <!-- Floating darkroom dust motes -->
+    <g>
+      <circle class="moteA" cx="112" cy="64" r="1.4" fill="#F2B872"/>
+      <circle class="moteB" cx="278" cy="174" r="1.8" fill="#EFEBE3"/>
+      <circle class="moteC" cx="468" cy="92" r="1.6" fill="#E2984A"/>
+      <circle class="moteA" cx="548" cy="198" r="1.2" fill="#6B9AB4"/>
+      <circle class="moteB" cx="684" cy="78" r="1.9" fill="#F2B872"/>
+      <circle class="moteC" cx="862" cy="152" r="1.4" fill="#EFEBE3"/>
+      <circle class="moteA" cx="1042" cy="68" r="1.7" fill="#6B9AB4"/>
+      <circle class="moteB" cx="1140" cy="188" r="1.3" fill="#E2984A"/>
+      <circle class="moteC" cx="96" cy="310" r="1.7" fill="#EFEBE3"/>
+      <circle class="moteA" cx="242" cy="412" r="1.5" fill="#E2984A"/>
+      <circle class="moteB" cx="426" cy="286" r="2.0" fill="#6B9AB4"/>
+      <circle class="moteC" cx="556" cy="398" r="1.3" fill="#F2B872"/>
+      <circle class="moteA" cx="718" cy="294" r="1.6" fill="#EFEBE3"/>
+      <circle class="moteB" cx="894" cy="418" r="1.9" fill="#6B9AB4"/>
+      <circle class="moteC" cx="1106" cy="336" r="1.5" fill="#F2B872"/>
+      <circle class="moteB" cx="144" cy="542" r="1.8" fill="#E2984A"/>
+      <circle class="moteC" cx="352" cy="634" r="1.4" fill="#6B9AB4"/>
+      <circle class="moteA" cx="522" cy="514" r="1.6" fill="#EFEBE3"/>
+      <circle class="moteB" cx="734" cy="622" r="1.7" fill="#F2B872"/>
+      <circle class="moteC" cx="964" cy="526" r="1.4" fill="#6B9AB4"/>
+      <circle class="moteA" cx="1124" cy="646" r="1.9" fill="#E2984A"/>
+    </g>
+
+    <!-- Subtle contrast scrim so foreground copy stays crisp under sweeping beams -->
+    <rect x="608" y="236" width="592" height="218" fill="#07080A" fill-opacity="0.18"/>
+
+    <!-- Window glass frame & hairline top specular -->
+    <rect x="608.5" y="236.5" width="591" height="217" rx="8" fill="none" stroke="#EFEBE3" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="632" y1="237" x2="1176" y2="237" stroke="url(#topSheen)" stroke-width="1"/>
+
+    <!-- Precision corner registration brackets -->
+    <g stroke="#6B9AB4" stroke-opacity="0.62" stroke-width="1.4" fill="none">
+      <polyline points="620,237 609,237 609,248"/>
+      <polyline points="1188,237 1199,237 1199,248"/>
+      <polyline points="620,453 609,453 609,442"/>
+      <polyline points="1188,453 1199,453 1199,442"/>
+    </g>
+
+    <!-- Eyebrow index -->
+    <text x="636" y="270" fill="#6B9AB4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.4" letter-spacing="1.6">004 · EV DEPOT · T-SQL</text>
+
+    <!-- Status pill -->
+    <g>
+      <rect x="1092" y="254" width="80" height="23" rx="11.5" fill="#0F0E0D" fill-opacity="0.82" stroke="#6B9AB4" stroke-opacity="0.48" stroke-width="1"/>
+      <circle class="dot-pulse" cx="1106" cy="265.5" r="2.8" fill="#6B9AB4"/>
+      <text x="1116" y="269" fill="#EFEBE3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="1.1">SHIPPED</text>
+    </g>
+
+    <!-- Card title -->
+    <text x="636" y="300" fill="#EFEBE3" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.35">GridSync — EV Charging Engine</text>
+
+    <!-- Accent hairline divider -->
+    <line x1="636" y1="313" x2="1172" y2="313" stroke="#EFEBE3" stroke-opacity="0.11" stroke-width="1"/>
+    <rect x="636" y="312" width="46" height="2" fill="#6B9AB4"/>
+
+    <!-- Description copy -->
+    <text x="636" y="337.0" fill="#C8CCD2" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.8">Database-driven fleet &amp; grid arbitration engine built in <tspan fill="#EFEBE3" font-weight="600">Microsoft</tspan></text>
+    <text x="636" y="357.5" fill="#C8CCD2" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.8"><tspan fill="#EFEBE3" font-weight="600">SQL Server (T-SQL)</tspan> — 13 normalized entities, 4 enforcement</text>
+    <text x="636" y="378.0" fill="#C8CCD2" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.8">triggers, and 9 locking-aware stored procedures — extended with a</text>
+    <text x="636" y="398.5" fill="#C8CCD2" font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.8">PostgreSQL/Supabase &amp; Express web upgrade.</text>
+
+    <!-- Subtle footer tech line -->
+    <line x1="636" y1="414" x2="1172" y2="414" stroke="#EFEBE3" stroke-opacity="0.075" stroke-width="1"/>
+    <text x="636" y="434" fill="#9AA2AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.9" letter-spacing="1.15">T-SQL  ·  SQL SERVER  ·  POSTGRESQL  ·  EXPRESS</text>
+  </g>
+</svg>

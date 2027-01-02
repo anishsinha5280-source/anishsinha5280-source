@@ -49,38 +49,38 @@ I build working systems across **browser 3D graphics**, **static code analysis**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/anishsinha5280-source/NightShift">NightShift — Vice Bay</a> &nbsp;<code>SHIPPED</code></h4>
-      <p>Open-world 3D browser driving game in <b>React, Vite, TypeScript &amp; Three.js (WebGL 2)</b>. Free Roam + 5 escalating checkpoint runs (<i>First Gear</i> → <i>The Night Shift</i>), Volterra GT clearcoat paint shader, Morning / Dusk / Night lighting, cascaded shadows, minimap, and WebGL fallback.</p>
-      <a href="https://anishsinha5280-source.github.io/NightShift/">Play Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/NightShift">Source ↗</a>
+      <a href="https://github.com/anishsinha5280-source/NightShift"><img src="./profile-card-nightshift.svg" width="100%" alt="NightShift — Vice Bay (SHIPPED): Open-world 3D browser driving game in React, Vite, TypeScript &amp; Three.js (WebGL 2)" /></a>
+      <br/>
+      <sub><a href="https://anishsinha5280-source.github.io/NightShift/">Play Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/NightShift">Source ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/anishsinha5280-source/DeadCode_Github_Visualiser">DeadCode — Codebase Archaeologist</a> &nbsp;<code>SHIPPED</code></h4>
-      <p>100% browser-local static analyzer and 3D architecture visualizer using <b>Three.js, React Three Fiber, Acorn &amp; GSAP</b>. Detects unreachable modules, unused exports, and circular dependencies via <b>Tarjan's SCC</b> with Orbit mode and a 2D SVG blueprint fallback.</p>
-      <a href="https://github.com/anishsinha5280-source/DeadCode_Github_Visualiser">Source ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/anishsinha5280-source/Cyber-ROI-Vulnerability-Risk-Prioritization">Cyber-ROI</a> &nbsp;<code>SHIPPED</code></h4>
-      <p>Budget-aware vulnerability risk prioritization in <b>React 19, TypeScript &amp; Supabase Auth</b>. Combines CVSS, EPSS, CISA KEV, asset criticality, exposure, and fix hours to maximize risk reduction per remediation hour with explainable baseline comparisons.</p>
-      <a href="https://trial2-0-ydb9.vercel.app/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/Cyber-ROI-Vulnerability-Risk-Prioritization">Source ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/anishsinha5280-source/Grid_Sync_EV_Charging_Station_Manager">GridSync — EV Charging Engine</a> &nbsp;<code>SHIPPED</code></h4>
-      <p>Database-driven fleet &amp; grid arbitration engine built in <b>Microsoft SQL Server (T-SQL)</b> — 13 normalized entities, 4 enforcement triggers, and 9 locking-aware stored procedures — extended with a PostgreSQL/Supabase &amp; Express web upgrade.</p>
-      <a href="https://dbms-project-trial.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/Grid_Sync_EV_Charging_Station_Manager">Source ↗</a>
+      <a href="https://github.com/anishsinha5280-source/DeadCode_Github_Visualiser"><img src="./profile-card-deadcode.svg" width="100%" alt="DeadCode — Codebase Archaeologist (SHIPPED): 100% browser-local static analyzer and 3D architecture visualizer using Three.js, React Three Fiber, Acorn &amp; GSAP" /></a>
+      <br/>
+      <sub><a href="https://github.com/anishsinha5280-source/DeadCode_Github_Visualiser">Source ↗</a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/anishsinha5280-source/neon_rift_survival_game">Neon Rift — Wave Survival</a> &nbsp;<code>SHIPPED</code></h4>
-      <p>Dual-target arena survival game built in <b>Godot 4 (desktop)</b> and <b>React / TypeScript Canvas (web)</b> with 3 enemy archetypes, 7 prewarmed object pools (560 entities), explicit FSM, and runtime PCM audio synthesis.</p>
-      <a href="https://neon-rift-survival-game.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/neon_rift_survival_game">Source ↗</a>
+      <a href="https://github.com/anishsinha5280-source/Cyber-ROI-Vulnerability-Risk-Prioritization"><img src="./profile-card-cyber-roi.svg" width="100%" alt="Cyber-ROI (SHIPPED): Budget-aware vulnerability risk prioritization in React 19, TypeScript &amp; Supabase Auth" /></a>
+      <br/>
+      <sub><a href="https://trial2-0-ydb9.vercel.app/">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/Cyber-ROI-Vulnerability-Risk-Prioritization">Source ↗</a></sub>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/anishsinha5280-source/qr-ticketing-system">CampusPass — QR Ticketing</a> &nbsp;<code>SHIPPED</code></h4>
-      <p>Full-stack campus event platform in <b>Next.js 16, PostgreSQL &amp; Drizzle ORM</b> issuing HS256 JWT-signed QR passes with transactional seat enforcement and atomic one-entry gate validation.</p>
-      <a href="https://qr-ticketing-system-one.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/qr-ticketing-system">Source ↗</a>
+      <a href="https://github.com/anishsinha5280-source/Grid_Sync_EV_Charging_Station_Manager"><img src="./profile-card-gridsync.svg" width="100%" alt="GridSync — EV Charging Engine (SHIPPED): Database-driven fleet &amp; grid arbitration engine built in Microsoft SQL Server (T-SQL) with a PostgreSQL/Supabase &amp; Express web upgrade" /></a>
+      <br/>
+      <sub><a href="https://dbms-project-trial.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/Grid_Sync_EV_Charging_Station_Manager">Source ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/anishsinha5280-source/neon_rift_survival_game"><img src="./profile-card-neon-rift.svg" width="100%" alt="Neon Rift — Wave Survival (SHIPPED): Dual-target arena survival game built in Godot 4 (desktop) and React / TypeScript Canvas (web)" /></a>
+      <br/>
+      <sub><a href="https://neon-rift-survival-game.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/neon_rift_survival_game">Source ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/anishsinha5280-source/qr-ticketing-system"><img src="./profile-card-campuspass.svg" width="100%" alt="CampusPass — QR Ticketing (SHIPPED): Full-stack campus event platform in Next.js 16, PostgreSQL &amp; Drizzle ORM issuing HS256 JWT-signed QR passes" /></a>
+      <br/>
+      <sub><a href="https://qr-ticketing-system-one.vercel.app">Live Demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anishsinha5280-source/qr-ticketing-system">Source ↗</a></sub>
     </td>
   </tr>
 </table>
